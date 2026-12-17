@@ -461,5 +461,7 @@ const historicalDrawData = [
     { date: "2026-11-26", crsScore: 547, drawType: "STEM" },
     { date: "2026-12-07", crsScore: 688, drawType: "PNP" },
     { date: "2026-12-09", crsScore: 550, drawType: "CEC" },
-    { date: "2026-12-14", crsScore: 367, drawType: "Military" }
+    { date: "2026-12-14", crsScore: 367, drawType: "Military" },
+    { date: "2026-12-16", crsScore: 424, drawType: "French Language" },
+    { date: "2026-12-17", crsScore: 518, drawType: "Researchers" }
 ];
